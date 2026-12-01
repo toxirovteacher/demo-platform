@@ -1,3 +1,4 @@
-# DEMO AKADEMIYA — demo platform
+# DEMO AKADEMIYA — demo platform (any subject)
 
-A learning platform for any subject. Setting up…
+Work in progress on this `wip` branch. The live site (`main`) is still a placeholder.
+See STATUS.md for what is done and what is next.
